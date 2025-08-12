@@ -1,0 +1,2 @@
+-> use npm init command before running.
+-> check the run/dev key-value under script object in the package.json.
